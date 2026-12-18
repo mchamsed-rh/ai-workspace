@@ -1,0 +1,18 @@
+# Keep local output, authentication data, and backups out of version control.
+.local/
+.env
+.env.*
+!.env.example
+*.bak
+*.bak-*
+auth.json
+credentials.json
+*.keychain
+*.keychain-db
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.py[cod]
+.DS_Store

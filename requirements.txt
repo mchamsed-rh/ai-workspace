@@ -1,0 +1,4 @@
+# Round-trip TOML merging preserves user comments and unrelated configuration.
+tomlkit==0.13.3
+# Native Windows ACLs protect recovery files without relying on chmod semantics.
+pywin32==312; sys_platform == "win32"

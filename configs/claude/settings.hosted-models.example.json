@@ -1,0 +1,29 @@
+{
+  "modelPicker": {
+    "options": [
+      {
+        "model": "rits/zai-org/glm-5-3",
+        "label": "GLM 5.3",
+        "description": "Hosted via EnMaaS",
+        "behavesAs": "claude-opus-4-8",
+        "contextWindow": "1048576",
+        "maxOutput": "131072"
+      },
+      {
+        "model": "rits/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "label": "DeepSeek V4.1 Flash",
+        "description": "Hosted via EnMaaS",
+        "behavesAs": "claude-opus-4-8",
+        "contextWindow": "1048576",
+        "maxOutput": "131072"
+      },
+      {
+        "model": "rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+        "label": "Muse Spark Open",
+        "description": "Hosted via EnMaaS",
+        "behavesAs": "claude-opus-4-8"
+      }
+    ]
+  },
+  "tui": "fullscreen"
+}

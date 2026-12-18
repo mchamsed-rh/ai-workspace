@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-11-27",
+  "sources": {
+    "codex": "Sanitized local configuration and client metadata cache",
+    "opencode": "Gateway model discovery plus models.dev metadata",
+    "claude": "Sanitized local configuration"
+  },
+  "notes": [
+    "Missing cache entries use models.dev efforts and maximum contexts. Working context is never raised automatically.",
+    "GPT-4o Mini is non-reasoning; the old 272000 context estimate is reduced to its documented 128000.",
+    "Catalog metadata is not a live guarantee that each feature works through this gateway.",
+    "The Codex catalog contains only the 22 models that passed Responses API text and function-call probes; Gemini failures remain in verification evidence, not in client definitions."
+  ],
+  "metadata_corrections": [
+    {
+      "slug": "gpt-5.3-codex",
+      "fields": [
+        "supported_reasoning_levels",
+        "input_modalities",
+        "max_context_window"
+      ]
+    },
+    {
+      "slug": "gpt-5.4",
+      "fields": [
+        "supported_reasoning_levels",
+        "input_modalities",
+        "max_context_window"
+      ]
+    },
+    {
+      "slug": "gpt-4o-mini",
+      "fields": [
+        "supported_reasoning_levels",
+        "support_verbosity",
+        "input_modalities",
+        "context_window",
+        "max_context_window"
+      ]
+    },
+    {
+      "slug": "gpt-5-mini",
+      "fields": [
+        "supported_reasoning_levels",
+        "input_modalities",
+        "max_context_window"
+      ]
+    },
+    {
+      "slug": "gpt-5.4-nano",
+      "fields": [
+        "supported_reasoning_levels",
+        "input_modalities",
+        "max_context_window"
+      ]
+    },
+    {
+      "slug": "gpt-5.4-mini",
+      "fields": [
+        "supported_reasoning_levels",
+        "input_modalities",
+        "max_context_window"
+      ]
+    },
+    {
+      "slug": "gpt-5.2",
+      "fields": [
+        "supported_reasoning_levels",
+        "input_modalities",
+        "max_context_window"
+      ]
+    }
+  ]
+}

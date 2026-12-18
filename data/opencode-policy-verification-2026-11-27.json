@@ -1,0 +1,14 @@
+{
+  "verified_on": "2026-11-27",
+  "opencode_version": "2.4.2",
+  "method": "Installed OpenCode CLI with standalone server and isolated XDG directories; model listing only, no inference.",
+  "allowed_providers": [
+    "enmaas-anthropic",
+    "enmaas-chat",
+    "enmaas-openai"
+  ],
+  "visible_models": 39,
+  "default_providers_visible": false,
+  "project_reenable_blocked": true,
+  "explicit_unapproved_request_blocked": true
+}

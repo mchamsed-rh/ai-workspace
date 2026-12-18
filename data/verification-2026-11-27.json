@@ -1,0 +1,417 @@
+{
+  "verified_on": "2026-11-27",
+  "opencode_version": "2.4.2",
+  "gateway": "https://api.enmaas.devshift.net",
+  "scope": "Short text requests; six OpenCode streaming agent/tool round trips. Images, effort levels, maximum context and long runs not tested.",
+  "responses": [
+    {
+      "model": "rits/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "rits/zai-org/glm-5-3",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.3-codex",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.4",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gemini-3.7-flash",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gemini-4-carbon",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gemini-4-argon",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gemini-4-neon",
+      "http_status": 404,
+      "text_ok": false,
+      "function_call_ok": null
+    },
+    {
+      "model": "gpt-6-luna",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-6-sol",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-6-astra",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.5",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "codex-auto-review",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-4o-mini",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5-mini",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.4-nano",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.4-mini",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    },
+    {
+      "model": "gpt-5.2",
+      "http_status": 200,
+      "text_ok": true,
+      "function_call_ok": true
+    }
+  ],
+  "opencode": [
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.3-codex",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.4",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.6-luna",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-6-luna",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-6.1-sol",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-6.1-terra",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-6-sol",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.6-terra",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-6-astra",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-6.2-astra",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-6.2-sol",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.5",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.6-sol",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "codex-auto-review",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-4o-mini",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5-mini",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.4-nano",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.4-mini",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-openai",
+      "model": "gpt-5.2",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "rits/zai-org/glm-5-3",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "rits/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-3.6-flash",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-3.7-flash",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-3.8-flash",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-3.1-pro-preview",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-4-carbon",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-4-argon",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-4-hydrogen",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-chat",
+      "model": "gemini-4-neon",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-haiku-5-5",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-haiku-4-5",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-opus-4-6",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-sonnet-4-6",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-opus-4-8",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-opus-5",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-opus-5-5",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-sonnet-5",
+      "text_ok": true
+    },
+    {
+      "provider": "enmaas-anthropic",
+      "model": "claude-sonnet-5-5",
+      "text_ok": true
+    }
+  ],
+  "agent_smoke": [
+    {
+      "model": "enmaas-openai/gpt-6.1-sol",
+      "completed": true,
+      "retries": 0
+    },
+    {
+      "model": "enmaas-chat/gemini-4-argon",
+      "completed": true,
+      "retries": 0
+    },
+    {
+      "model": "enmaas-anthropic/claude-sonnet-5-5",
+      "completed": true,
+      "retries": 0
+    },
+    {
+      "model": "enmaas-chat/rits/zai-org/glm-5-3",
+      "completed": true,
+      "retries": 0
+    },
+    {
+      "model": "enmaas-chat/rits/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "completed": true,
+      "retries": 0
+    },
+    {
+      "model": "enmaas-chat/rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+      "completed": true,
+      "retries": 1
+    }
+  ]
+}

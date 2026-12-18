@@ -1,0 +1,2 @@
+[mcp_servers.gitlab]
+url = @GITLAB_MCP_URL@

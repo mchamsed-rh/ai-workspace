@@ -1,0 +1,1000 @@
+{
+  "models": [
+    {
+      "slug": "rits/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "display_name": "DeepSeek V4.1 Flash (EnMaaS)",
+      "description": "DeepSeek V4.1 Flash via EnMaaS/vLLM. Text/image input, text output; 1,048,576-token context. Grammar-format custom tools are rejected; hosted tools are not executed. Reasoning consumes output tokens: small output budgets can finish with length and no visible answer. 131,072 output tokens is a practical example ceiling, not a gateway hard limit.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses"
+        },
+        {
+          "effort": "medium",
+          "description": "Balanced"
+        },
+        {
+          "effort": "high",
+          "description": "Deeper reasoning"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 101,
+      "context_window": 1048576,
+      "max_context_window": 1048576,
+      "apply_patch_tool_type": null,
+      "supports_search_tool": false
+    },
+    {
+      "slug": "rits/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+      "display_name": "Muse Spark Open (EnMaaS)",
+      "description": "Muse Spark Open via EnMaaS/vLLM. Text/image input, text output; 1,048,576-token context. Grammar-format custom tools are rejected; hosted tools are not executed. Reasoning consumes output tokens: small output budgets can finish with length and no visible answer. 131,072 output tokens is a practical example ceiling, not a gateway hard limit.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses"
+        },
+        {
+          "effort": "medium",
+          "description": "Balanced"
+        },
+        {
+          "effort": "high",
+          "description": "Deeper reasoning"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 104,
+      "context_window": 1048576,
+      "max_context_window": 1048576,
+      "apply_patch_tool_type": null,
+      "supports_search_tool": false
+    },
+    {
+      "slug": "rits/zai-org/glm-5-3",
+      "display_name": "GLM 5.3 (EnMaaS)",
+      "description": "GLM 5.3 via EnMaaS/vLLM. Text input/output only; 1,048,576-token context. Images anywhere in conversation history cause HTTP 400. Grammar-format custom tools are rejected; hosted tools are not executed. Server-side tool injection can fail. Streaming may emit finish_reason before the final content/reasoning deltas.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses"
+        },
+        {
+          "effort": "medium",
+          "description": "Balanced"
+        },
+        {
+          "effort": "high",
+          "description": "Deeper reasoning"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text"
+      ],
+      "priority": 102,
+      "context_window": 1048576,
+      "max_context_window": 1048576,
+      "apply_patch_tool_type": null,
+      "supports_search_tool": false
+    },
+    {
+      "slug": "gpt-5.6-luna",
+      "display_name": "OpenAI GPT-5.6 Luna (EnMaaS)",
+      "description": "GPT-5.6 Luna via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 103,
+      "context_window": 872000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-5.3-codex",
+      "display_name": "OpenAI GPT-5.3 Codex (EnMaaS)",
+      "description": "GPT-5.3 Codex via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "none",
+          "description": "None"
+        },
+        {
+          "effort": "low",
+          "description": "Low"
+        },
+        {
+          "effort": "medium",
+          "description": "Medium"
+        },
+        {
+          "effort": "high",
+          "description": "High"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Xhigh"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 105,
+      "context_window": 272000,
+      "max_context_window": 400000
+    },
+    {
+      "slug": "gpt-5.4",
+      "display_name": "OpenAI GPT-5.4 (EnMaaS)",
+      "description": "GPT-5.4 via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "none",
+          "description": "None"
+        },
+        {
+          "effort": "low",
+          "description": "Low"
+        },
+        {
+          "effort": "medium",
+          "description": "Medium"
+        },
+        {
+          "effort": "high",
+          "description": "High"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Xhigh"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 106,
+      "context_window": 272000,
+      "max_context_window": 1050000
+    },
+    {
+      "slug": "gpt-6-luna",
+      "display_name": "OpenAI GPT-6 Luna (EnMaaS)",
+      "description": "GPT-6 Luna via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 115,
+      "context_window": 272000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-6.1-sol",
+      "display_name": "OpenAI GPT-6.1 Sol (EnMaaS)",
+      "description": "GPT-6.1 Sol via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 116,
+      "context_window": 500000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-6.1-terra",
+      "display_name": "OpenAI GPT-6.1 Terra (EnMaaS)",
+      "description": "GPT-6.1 Terra via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 117,
+      "context_window": 500000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-6-sol",
+      "display_name": "OpenAI GPT-6 Sol (EnMaaS)",
+      "description": "GPT-6 Sol via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 118,
+      "context_window": 272000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-5.6-terra",
+      "display_name": "OpenAI GPT-5.6 Terra (EnMaaS)",
+      "description": "GPT-5.6 Terra via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 119,
+      "context_window": 272000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-6-astra",
+      "display_name": "OpenAI GPT-6 Astra (EnMaaS)",
+      "description": "GPT-6 Astra via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 120,
+      "context_window": 272000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-6.2-astra",
+      "display_name": "OpenAI GPT-6.2 Astra (EnMaaS)",
+      "description": "GPT-6.2 Astra via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 121,
+      "context_window": 272000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-6.2-sol",
+      "display_name": "OpenAI GPT-6.2 Sol (EnMaaS)",
+      "description": "GPT-6.2 Sol via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 122,
+      "context_window": 500000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-5.5",
+      "display_name": "OpenAI GPT-5.5 (EnMaaS)",
+      "description": "GPT-5.5 via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 123,
+      "context_window": 272000,
+      "max_context_window": 272000
+    },
+    {
+      "slug": "gpt-5.6-sol",
+      "display_name": "OpenAI GPT-5.6 Sol (EnMaaS)",
+      "description": "GPT-5.6 Sol via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        },
+        {
+          "effort": "ultra",
+          "description": "Maximum reasoning with automatic task delegation"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 124,
+      "context_window": 272000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "codex-auto-review",
+      "display_name": "Codex Auto Review (EnMaaS)",
+      "description": "Codex Auto Review via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Fast responses with lighter reasoning"
+        },
+        {
+          "effort": "medium",
+          "description": "Balances speed and reasoning depth for everyday tasks"
+        },
+        {
+          "effort": "high",
+          "description": "Greater reasoning depth for complex problems"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Extra high reasoning depth for complex problems"
+        },
+        {
+          "effort": "max",
+          "description": "Maximum reasoning depth for the hardest problems"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 125,
+      "context_window": 272000,
+      "max_context_window": 872000
+    },
+    {
+      "slug": "gpt-4o-mini",
+      "display_name": "OpenAI GPT-4o Mini (EnMaaS)",
+      "description": "GPT-4o Mini via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": false,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 126,
+      "context_window": 128000,
+      "max_context_window": 128000
+    },
+    {
+      "slug": "gpt-5-mini",
+      "display_name": "OpenAI GPT-5 Mini (EnMaaS)",
+      "description": "GPT-5 Mini via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "minimal",
+          "description": "Minimal"
+        },
+        {
+          "effort": "low",
+          "description": "Low"
+        },
+        {
+          "effort": "medium",
+          "description": "Medium"
+        },
+        {
+          "effort": "high",
+          "description": "High"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 127,
+      "context_window": 272000,
+      "max_context_window": 400000
+    },
+    {
+      "slug": "gpt-5.4-nano",
+      "display_name": "OpenAI GPT-5.4 Nano (EnMaaS)",
+      "description": "GPT-5.4 Nano via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "none",
+          "description": "None"
+        },
+        {
+          "effort": "low",
+          "description": "Low"
+        },
+        {
+          "effort": "medium",
+          "description": "Medium"
+        },
+        {
+          "effort": "high",
+          "description": "High"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Xhigh"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 128,
+      "context_window": 272000,
+      "max_context_window": 400000
+    },
+    {
+      "slug": "gpt-5.4-mini",
+      "display_name": "OpenAI GPT-5.4 Mini (EnMaaS)",
+      "description": "GPT-5.4 Mini via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "none",
+          "description": "None"
+        },
+        {
+          "effort": "low",
+          "description": "Low"
+        },
+        {
+          "effort": "medium",
+          "description": "Medium"
+        },
+        {
+          "effort": "high",
+          "description": "High"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Xhigh"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 129,
+      "context_window": 272000,
+      "max_context_window": 400000
+    },
+    {
+      "slug": "gpt-5.2",
+      "display_name": "OpenAI GPT-5.2 (EnMaaS)",
+      "description": "GPT-5.2 via the EnMaaS gateway.",
+      "base_instructions": "You are Codex, a coding agent. You and the user share one workspace. Use the available tools to complete the task.",
+      "supported_reasoning_levels": [
+        {
+          "effort": "none",
+          "description": "None"
+        },
+        {
+          "effort": "low",
+          "description": "Low"
+        },
+        {
+          "effort": "medium",
+          "description": "Medium"
+        },
+        {
+          "effort": "high",
+          "description": "High"
+        },
+        {
+          "effort": "xhigh",
+          "description": "Xhigh"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "support_verbosity": true,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "experimental_supported_tools": [],
+      "tool_mode": "direct",
+      "use_responses_lite": false,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "priority": 130,
+      "context_window": 272000,
+      "max_context_window": 400000
+    }
+  ]
+}

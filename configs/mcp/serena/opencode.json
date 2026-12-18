@@ -1,0 +1,21 @@
+{
+  "mcp": {
+    "servers": {
+      "serena": {
+        "type": "local",
+        "command": [
+          "@SERENA_COMMAND@",
+          "start-mcp-server",
+          "--context",
+          "ide",
+          "--agent-interface",
+          "repl",
+          "--project-from-cwd",
+          "--open-web-dashboard",
+          "false"
+        ],
+        "codemode": false
+      }
+    }
+  }
+}

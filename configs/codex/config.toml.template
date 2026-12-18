@@ -1,0 +1,12 @@
+# Configuration fragment for the local ChatGPT/Codex runtime using ~/.codex/config.toml.
+# scripts/configure.py fills in the catalog path for the target machine.
+model = "gpt-6.1-sol"
+model_provider = "enmaas"
+model_reasoning_effort = "low"
+model_catalog_json = @MODEL_CATALOG_JSON@
+
+[model_providers.enmaas]
+name = "EnMaaS"
+base_url = "https://api.enmaas.devshift.net/v1"
+env_key = "ENMAAS_API_KEY"
+wire_api = "responses"

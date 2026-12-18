@@ -1,0 +1,10 @@
+#!/bin/zsh -f
+emulate -L zsh
+unsetopt xtrace verbose allexport
+
+if [[ ! -r "$HOME/.zshrc.d/enmaas.zsh" ]]; then
+  print -u2 -- 'EnMaaS functions are missing: install ~/.zshrc.d/enmaas.zsh first.'
+  exit 1
+fi
+source "$HOME/.zshrc.d/enmaas.zsh" || exit 1
+enmaas-session-load

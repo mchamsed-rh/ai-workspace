@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "google-workspace": {
+        "type": "remote",
+        "url": "https://gworkspace.corp.redhat.com/mcp",
+        "oauth": {
+          "callback_port": 19877,
+          "redirect_uri": "http://127.0.0.1:19877/callback"
+        }
+      }
+    }
+  }
+}

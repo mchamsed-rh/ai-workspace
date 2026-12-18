@@ -1,0 +1,10 @@
+{
+  "mcp": {
+    "servers": {
+      "gitlab": {
+        "type": "remote",
+        "url": "@GITLAB_MCP_URL@"
+      }
+    }
+  }
+}

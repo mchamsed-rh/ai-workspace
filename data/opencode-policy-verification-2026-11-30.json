@@ -1,0 +1,15 @@
+{
+  "verified_on": "2026-11-30",
+  "opencode_version": "2.4.3",
+  "method": "Installed OpenCode CLI: models --standalone with repository configuration, isolated HOME and XDG directories, credential environment variables removed, no Keychain access or inference.",
+  "allowed_providers": [
+    "enmaas-anthropic",
+    "enmaas-chat",
+    "enmaas-openai"
+  ],
+  "visible_models": 39,
+  "default_providers_visible": false,
+  "project_reenable_blocked": null,
+  "explicit_unapproved_request_blocked": null,
+  "limitations": "Model visibility only. Project re-enable and explicit blocked-request checks were not repeated; see the separate 2.4.2 evidence. This does not verify reload of an existing desktop or shared server."
+}

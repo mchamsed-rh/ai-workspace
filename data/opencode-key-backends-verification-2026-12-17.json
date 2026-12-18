@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "opencode_version": "2.4.6",
+  "platform": "macOS arm64",
+  "method": "Isolated HOME and XDG directories; no ENMAAS_API_KEY; command identity emits a synthetic token; all provider endpoints redirected to a localhost HTTP stub.",
+  "real_credentials_used": false,
+  "gateway_requests": false,
+  "inference_performed": false,
+  "expected_http_status": 401,
+  "expected_process_exit": 1,
+  "results": [
+    {"provider": "enmaas-openai", "route": "/v1/responses", "bearer_token_matches": true, "isolated_home_files_containing_literal_test_token": 0},
+    {"provider": "enmaas-chat", "route": "/v1/chat/completions", "bearer_token_matches": true, "isolated_home_files_containing_literal_test_token": 0},
+    {"provider": "enmaas-anthropic", "route": "/v1/messages", "bearer_token_matches": true, "isolated_home_files_containing_literal_test_token": 0}
+  ],
+  "limitations": [
+    "The stub deliberately rejects requests to prevent inference; the token is validated by the stub, not by the gateway.",
+    "No real Keychain lookup, unlock dialog, reboot behavior, or live model request is exercised by this synthetic test.",
+    "A scan for the literal synthetic token under temporary HOME is not a guarantee about all credential persistence, OS-wide logs, memory, or swap.",
+    "The five-minute bare-token cache duration is documented behavior, not a measured expiry test."
+  ]
+}
